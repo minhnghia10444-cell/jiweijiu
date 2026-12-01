@@ -1,0 +1,7 @@
+interface:
+  display_name: "饮品海报工作室"
+  short_description: "将饮品照片转成手绘配方海报并支持逐轮精修与文字校对"
+  brand_color: "#B7793A"
+  default_prompt: "Use $jiweijiu to turn my drink photo into a polished hand-painted recipe poster."
+policy:
+  allow_implicit_invocation: true
