@@ -4,6 +4,7 @@
 
 <p align="center">
   <code>$jiweijiu</code> ·
+  <a href="#效果展示">效果展示</a> ·
   <a href="#什么时候用">使用场景</a> ·
   <a href="#为什么值得用">设计价值</a> ·
   <a href="#快速开始">快速开始</a> ·
@@ -15,6 +16,15 @@
 ## 它能做什么
 
 `$jiweijiu` 是一个饮品海报 Skill。给它一张饮品照片、一张参考海报或一段文字描述，就能借助图像工具生成竖版水彩海报。默认风格是暖白手工纸、居中酒杯、彩铅细节与手写箭头标注。你也可以在同一张海报上继续调整文字、配方、装饰和位置。
+
+## 效果展示
+
+以下是这套海报工作流的实际生成结果。点击图片可查看原图。
+
+| 柚香蜜桃气泡饮 | 教父 | 乖摸摸头 |
+| :---: | :---: | :---: |
+| <a href="assets/yuzu-peach-fizz.png"><img src="assets/yuzu-peach-fizz.png" alt="柚香蜜桃气泡饮海报：淡金色酒液、柚子片、蜜桃和中文手写标注" width="236"></a> | <a href="assets/the-godfather.png"><img src="assets/the-godfather.png" alt="教父鸡尾酒海报：琥珀色酒液、大块方冰和一端冒烟的肉桂棒" width="236"></a> | <a href="assets/osmanthus-cocktail.png"><img src="assets/osmanthus-cocktail.png" alt="乖摸摸头鸡尾酒海报：清透酒液、红枫叶和桂花" width="236"></a> |
+| 果饮主题与暖色水彩 | 经典鸡尾酒与肉桂局部精修 | 参考照片转绘与桂花标注 |
 
 ## 什么时候用
 
